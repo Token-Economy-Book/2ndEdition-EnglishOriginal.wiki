@@ -47,11 +47,11 @@ Without cryptography, there could be no distributed consensus in a network of ac
 Hashing is a method for transforming large amounts of data into short numbers that are difficult to guess. One can convert a text or a picture, which represents a variable-length bit sequence, to produce a fixed-length bit sequence in the form of a hash. These functions ensure data integrity. The Bitcoin network uses Secure Hash Algorithms (SHA), such as SHA-256. An important property of hashes is that if one single bit of input data is changed, the output changes significantly, which makes it easy to detect small changes in large text files, for example. As you can see from the example below,[^5] an entirely different hash gets generated when we change only one symbol. This is based on the “avalanche effect,” and it is useful for easily providing data integrity. An entirely different string results from hashing the hash.
 
 
-* Hash of the sentence “**How to buy Bitcoin?”: 156aedcfab1d49f73abddd89faf78d9930e4b523ab804026310c973bfa707d37
+* Hash of the sentence “How to buy Bitcoin?”: 156aedcfab1d49f73abddd89faf78d9930e4b523ab804026310c973bfa707d37
 
-* Hash of the sentence “**How to buy Bitcoin”: 4314d903f04e90e4a5057685243c903fbcfa4f8ec75ec797e1780ed5c891b1bf
+* Hash of the sentence “How to buy Bitcoin”: 4314d903f04e90e4a5057685243c903fbcfa4f8ec75ec797e1780ed5c891b1bf
 
-* Hashing the hash** produces: 4c9622e1148ff0b855de50e62999d194039eb2faa9e715cc9d9ef604015aa1fe
+* Hashing the hash produces: 4c9622e1148ff0b855de50e62999d194039eb2faa9e715cc9d9ef604015aa1fe
 
 The avalanche effect describes the behavior of a mathematical function where even a slight change in an input string should cause the resulting hash value to change drastically. This means that if one adds only one word, or even a comma, to a document of several hundred pages, the hash of that document will change. A document’s hash value can, therefore, serve as a cryptographic twin of the document, which is why it is often referred to as a “digital fingerprint.” As a result of this, one does not need to encrypt the entire document with a sender’s private key, as this consumes time, bandwidth and money. Instead one can compute the document’s hash value. 
 
